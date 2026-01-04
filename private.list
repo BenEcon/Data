@@ -1,3 +1,6 @@
+# 规则名称: Private
+# 规则统计: 28
+
 DOMAIN-SUFFIX,icloud-content.com,DIRECT
 DOMAIN-SUFFIX,cloudflare.com,DIRECT
 DOMAIN-SUFFIX,chatgpt.com,PROXY
